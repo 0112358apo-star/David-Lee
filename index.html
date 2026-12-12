@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李炳蔚 | Bingwei Li — 个人学术主页</title>
+  <meta name="description" content="Bingwei Li (李炳蔚), PhD Candidate in Applied Linguistics at Hunan Normal University. Research in language testing and assessment, psychometrics, generative AI in language education, and meta-analysis." />
+  <meta property="og:title" content="Bingwei Li (李炳蔚) — Academic Homepage" />
+  <meta property="og:description" content="PhD Candidate in Applied Linguistics, Foreign Studies College, Hunan Normal University." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/avatar.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bingwei Li",
+    "alternateName": "李炳蔚",
+    "jobTitle": "PhD Candidate in Applied Linguistics",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Hunan Normal University"
+    },
+    "email": "mailto:david315802138@hunnu.edu.cn",
+    "sameAs": [
+      "https://scholar.google.com.hk/citations?user=qw72dOkAAAAJ",
+      "https://orcid.org/0009-0003-8928-2031",
+      "https://www.researchgate.net/profile/Bingwei-Li-2"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+  <header class="topbar" id="top">
+    <div class="topbar-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-monogram" aria-hidden="true">BL</span>
+        <span class="brand-text" id="brand-name">李炳蔚</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" data-section="about"></a>
+        <a href="#publications" class="nav-link" data-section="publications"></a>
+        <a href="#projects" class="nav-link" data-section="projects"></a>
+        <a href="#service" class="nav-link" data-section="service"></a>
+        <a href="#education" class="nav-link" data-section="education"></a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" id="lang-zh" data-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" hidden>
+      <a href="#about" class="mobile-nav-link" data-section="about"></a>
+      <a href="#publications" class="mobile-nav-link" data-section="publications"></a>
+      <a href="#projects" class="mobile-nav-link" data-section="projects"></a>
+      <a href="#service" class="mobile-nav-link" data-section="service"></a>
+      <a href="#education" class="mobile-nav-link" data-section="education"></a>
+    </nav>
+  </header>
+
+  <div class="page-shell">
+    <!-- Left Profile Sidebar -->
+    <aside class="sidebar" aria-label="Scholar profile">
+      <div class="profile-card">
+        <div class="avatar-frame">
+          <img src="assets/avatar.jpg" alt="Bingwei Li (李炳蔚)" class="avatar-img" width="220" height="220" />
+        </div>
+
+        <div class="identity-block">
+          <h1 class="scholar-name" id="scholar-name"></h1>
+          <p class="scholar-alt-name" id="scholar-alt-name"></p>
+          <p class="scholar-role" id="scholar-role"></p>
+          <p class="scholar-affiliation" id="scholar-affiliation"></p>
+        </div>
+
+        <div class="meta-rows" id="meta-rows"></div>
+
+        <div class="metrics-strip" id="metrics-strip" aria-label="Academic summary metrics"></div>
+
+        <div class="contact-actions" id="contact-actions"></div>
+
+        <div class="profile-footer-action">
+          <button type="button" class="print-cv-btn" id="print-cv-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span id="print-cv-label"></span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Main Academic Content -->
+    <main class="main-content" id="main-content">
+      <!-- About & Research Interests -->
+      <section class="section" id="about" aria-labelledby="heading-about">
+        <div class="section-header">
+          <span class="section-kicker" id="kicker-about"></span>
+          <h2 class="section-title" id="heading-about"></h2>
+        </div>
+
+        <div class="bio-card">
+          <p class="bio-lead" id="bio-lead"></p>
+          <p class="bio-body" id="bio-body"></p>
+        </div>
+
+        <div class="subsection">
+          <h3 class="subsection-title" id="heading-interests"></h3>
+          <div class="interests-grid" id="interests-grid"></div>
+        </div>
+      </section>
+
+      <!-- Peer-Reviewed Publications -->
+      <section class="section" id="publications" aria-labelledby="heading-publications">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker" id="kicker-publications"></span>
+            <h2 class="section-title" id="heading-publications"></h2>
+          </div>
+          <p class="section-note" id="pub-note"></p>
+        </div>
+
+        <div class="pub-toolbar">
+          <div class="filter-tabs" id="pub-filters" role="tablist" aria-label="Filter publications"></div>
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="pub-search" class="search-input" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="pub-list" id="pub-list"></div>
+
+        <div class="under-review-box" id="under-review-box"></div>
+      </section>
+
+      <!-- Research Grants & Projects -->
+      <section class="section" id="projects" aria-labelledby="heading-projects">
+        <div class="section-header">
+          <span class="section-kicker" id="kicker-projects"></span>
+          <h2 class="section-title" id="heading-projects"></h2>
+        </div>
+
+        <div class="projects-list" id="projects-list"></div>
+      </section>
+
+      <!-- Academic Peer-Review Service -->
+      <section class="section" id="service" aria-labelledby="heading-service">
+        <div class="section-header">
+          <span class="section-kicker" id="kicker-service"></span>
+          <h2 class="section-title" id="heading-service"></h2>
+        </div>
+
+        <p class="service-intro" id="service-intro"></p>
+        <ul class="journals-grid" id="journals-grid"></ul>
+      </section>
+
+      <!-- Education, Skills & Languages -->
+      <section class="section" id="education" aria-labelledby="heading-education">
+        <div class="section-header">
+          <span class="section-kicker" id="kicker-education"></span>
+          <h2 class="section-title" id="heading-education"></h2>
+        </div>
+
+        <div class="timeline" id="education-timeline"></div>
+
+        <div class="subsection">
+          <h3 class="subsection-title" id="heading-skills"></h3>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <p id="footer-copy"></p>
+          <p id="footer-updated"></p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
