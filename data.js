@@ -155,6 +155,27 @@ window.SCHOLAR_DATA = {
 
   publications: [
     {
+      id: "pub-li2026tam",
+      year: "2026",
+      category: "ssci_sci",
+      indexBadge: "SSCI",
+      authorship: "first",
+      authors: "Li, B., Yang, Y., & Xiao, Q.",
+      title: "Understanding EFL learners’ acceptance of ChatGPT for English learning: A meta-analysis of core TAM paths",
+      journal: "Journal of Educational Computing Research",
+      venueDetails: "Advance online publication",
+      doi: "10.1177/07356331261518248",
+      keywords: ["ChatGPT", "EFL", "English learning", "technology acceptance model", "TAM", "meta-analysis"],
+      apa: "Li, B., Yang, Y., & Xiao, Q. (2026). Understanding EFL learners’ acceptance of ChatGPT for English learning: A meta-analysis of core TAM paths. Journal of Educational Computing Research. Advance online publication. https://doi.org/10.1177/07356331261518248",
+      bibtex: `@article{li2026tam,
+  author  = {Li, Bingwei and Yang, Yanyu and Xiao, Qunhan},
+  title   = {Understanding {EFL} learners’ acceptance of {ChatGPT} for {English} learning: A meta-analysis of core {TAM} paths},
+  journal = {Journal of Educational Computing Research},
+  year    = {2026},
+  doi     = {10.1177/07356331261518248}
+}`
+    },
+    {
       id: "pub-1",
       year: "2026",
       category: "ssci_sci",
