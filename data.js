@@ -32,7 +32,6 @@ window.SCHOLAR_DATA = {
     copyBib: { zh: "复制 BibTeX", en: "Copy BibTeX" },
     searchPlaceholder: { zh: "搜索论文、期刊或关键词…", en: "Search papers, journals…" },
     noPublications: { zh: "未找到匹配的论文条目。", en: "No matching publications found." },
-    underReviewLabel: { zh: "已录用待刊论文（SSCI）", en: "Accepted / Forthcoming Manuscript (SSCI)" },
     nav: {
       about: { zh: "简介与方向", en: "About" },
       publications: { zh: "学术论文", en: "Publications" },
@@ -107,7 +106,7 @@ window.SCHOLAR_DATA = {
     metrics: [
       { value: "8", label: { zh: "SSCI / SCI", en: "SSCI / SCI" } },
       { value: "1", label: { zh: "CSSCI", en: "CSSCI" } },
-      { value: "9", label: { zh: "审稿期刊", en: "Journals" } }
+      { value: "10", label: { zh: "审稿期刊", en: "Journals" } }
     ]
   },
 
@@ -117,8 +116,8 @@ window.SCHOLAR_DATA = {
       en: "PhD candidate specializing in language assessment, psychometrics, and generative AI in education. Author of eight published or accepted SSCI/SCI-indexed journal articles (six as first author) and one second-author CSSCI article."
     },
     body: {
-      zh: "熟练运用项目反应理论（IRT）、多面 Rasch 分析、元分析、结构方程模型及基于语料库的文本分析等定量与计算研究方法，并担任 9 本国际学术期刊的审稿人。预计于 2027 年 12 月前完成博士学业。",
-      en: "Experienced in item response theory (IRT), many-facet Rasch analysis, meta-analysis, structural equation modeling, and corpus-based analysis. Serves as a peer reviewer for nine international academic journals. Expected PhD completion: before December 2027."
+      zh: "熟练运用项目反应理论（IRT）、多面 Rasch 分析、元分析、结构方程模型及基于语料库的文本分析等定量与计算研究方法，并担任 10 本国际学术期刊的审稿人。预计于 2027 年 12 月前完成博士学业。",
+      en: "Experienced in item response theory (IRT), many-facet Rasch analysis, meta-analysis, structural equation modeling, and corpus-based analysis. Serves as a peer reviewer for ten international academic journals. Expected PhD completion: before December 2027."
     }
   },
 
@@ -375,13 +374,6 @@ window.SCHOLAR_DATA = {
     }
   ],
 
-  underReview: {
-    journal: "Journal of Educational Computing Research",
-    status: {
-      zh: "第一作者 · 已录用（Accepted）",
-      en: "First Author · Accepted (In Press)"
-    }
-  },
 
   projects: [
     {
@@ -440,12 +432,13 @@ window.SCHOLAR_DATA = {
 
   service: {
     intro: {
-      zh: "担任以下 9 本国际学术期刊的同行评审专家（Peer Reviewer）：",
-      en: "Serving as an ad-hoc peer reviewer for nine international academic journals:"
+      zh: "担任以下 10 本国际学术期刊的同行评审专家（Peer Reviewer）：",
+      en: "Serving as an ad-hoc peer reviewer for ten international academic journals:"
     },
     journals: [
       "Journal of Psychoeducational Assessment",
       "Journal of Educational Computing Research",
+      "BMC Psychology",
       "IEEE Access",
       "SAGE Open",
       "Language Testing in Asia",

@@ -406,14 +406,7 @@
     renderPubFilters();
     renderPubList();
 
-    const ur = DATA.underReview;
-    document.getElementById("under-review-box").innerHTML = `
-      <div class="under-review-left">
-        <span class="under-review-label">${escapeHtml(t(DATA.ui.underReviewLabel))}</span>
-        <span class="under-review-journal"><em>${escapeHtml(ur.journal)}</em></span>
-      </div>
-      <span class="under-review-pill">${escapeHtml(t(ur.status))}</span>
-    `;
+    document.getElementById("under-review-box")?.remove();
   }
 
   function renderProjects() {
